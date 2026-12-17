@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>EMMS</RootNamespace>
+    <AssemblyName>EMMS</AssemblyName>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.0.0</Version>
+    <Description>Emergency Maintenance Management System - New Mansoura University</Description>
+    <Company>Faculty of Computer Science and Engineering - NMU</Company>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Copies Resources\nmu-logo.png next to the .exe so the official logo can be shown -->
+    <None Update="Resources\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

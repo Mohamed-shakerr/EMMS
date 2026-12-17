@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title description">
+  <title id="title">NMU EMMS dashboard preview</title>
+  <desc id="description">An illustrative campus maintenance dashboard with request summary cards and a request queue.</desc>
+  <rect width="1200" height="650" rx="26" fill="#f3f5f8"/>
+  <rect x="22" y="22" width="1156" height="606" rx="22" fill="#ffffff"/>
+  <path d="M44 22h234v606H44a22 22 0 0 1-22-22V44a22 22 0 0 1 22-22Z" fill="#1b2a4a"/>
+  <circle cx="82" cy="72" r="20" fill="#8b0000"/>
+  <path d="M74 72h16M82 64v16" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <text x="114" y="68" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">NMU EMMS</text>
+  <text x="114" y="89" fill="#91a2c2" font-family="Segoe UI,Arial,sans-serif" font-size="11">ADMINISTRATOR</text>
+  <rect x="60" y="127" width="178" height="42" rx="11" fill="#23365d"/>
+  <rect x="75" y="142" width="13" height="13" rx="3" fill="#d44545"/>
+  <text x="101" y="153" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">Buildings Dashboard</text>
+  <text x="76" y="205" fill="#9ba9c0" font-family="Segoe UI,Arial,sans-serif" font-size="12">WORKSPACE</text>
+  <g fill="#dce3ef" font-family="Segoe UI,Arial,sans-serif" font-size="13">
+    <text x="101" y="240">Review Queue</text>
+    <text x="101" y="284">Awaiting Assignment</text>
+    <text x="101" y="328">All Requests</text>
+    <text x="101" y="372">Technician Queues</text>
+    <text x="101" y="416">Manage Users</text>
+  </g>
+  <g fill="#91a2c2">
+    <circle cx="82" cy="236" r="5"/><circle cx="82" cy="280" r="5"/>
+    <circle cx="82" cy="324" r="5"/><circle cx="82" cy="368" r="5"/>
+    <circle cx="82" cy="412" r="5"/>
+  </g>
+  <path d="M60 554h178" stroke="#35476a"/>
+  <text x="76" y="586" fill="#91a2c2" font-family="Segoe UI,Arial,sans-serif" font-size="11">NEW MANSOURA UNIVERSITY</text>
+  <text x="318" y="81" fill="#1b2a4a" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="700">Buildings Dashboard</text>
+  <text x="318" y="108" fill="#6c757d" font-family="Segoe UI,Arial,sans-serif" font-size="13">Maintenance activity across campus</text>
+  <rect x="318" y="139" width="258" height="105" rx="16" fill="#fff8e9" stroke="#f1e2bd"/>
+  <rect x="596" y="139" width="258" height="105" rx="16" fill="#f0f3f9" stroke="#dce3ef"/>
+  <rect x="874" y="139" width="258" height="105" rx="16" fill="#ebf8f0" stroke="#cce9d7"/>
+  <circle cx="353" cy="174" r="13" fill="#f39c12"/>
+  <circle cx="631" cy="174" r="13" fill="#1b2a4a"/>
+  <circle cx="909" cy="174" r="13" fill="#27ae60"/>
+  <text x="379" y="178" fill="#6c757d" font-family="Segoe UI,Arial,sans-serif" font-size="12">PENDING REVIEW</text>
+  <text x="657" y="178" fill="#6c757d" font-family="Segoe UI,Arial,sans-serif" font-size="12">AWAITING ASSIGNMENT</text>
+  <text x="935" y="178" fill="#6c757d" font-family="Segoe UI,Arial,sans-serif" font-size="12">IN PROGRESS</text>
+  <text x="345" y="222" fill="#1b2a4a" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700">04</text>
+  <text x="623" y="222" fill="#1b2a4a" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700">01</text>
+  <text x="901" y="222" fill="#1b2a4a" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700">02</text>
+  <text x="318" y="292" fill="#1b2a4a" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">Recent maintenance requests</text>
+  <text x="318" y="316" fill="#6c757d" font-family="Segoe UI,Arial,sans-serif" font-size="12">A quick view of work reported around campus</text>
+  <rect x="318" y="337" width="814" height="45" rx="9" fill="#1b2a4a"/>
+  <g fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="600">
+    <text x="340" y="364">REQUEST</text><text x="630" y="364">BUILDING</text>
+    <text x="780" y="364">PRIORITY</text><text x="938" y="364">STATUS</text>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="12">
+    <rect x="318" y="391" width="814" height="54" fill="#fff"/>
+    <text x="340" y="423" fill="#1b2a4a" font-weight="600">Sparking wall socket</text>
+    <text x="630" y="423" fill="#6c757d">Building 1</text>
+    <rect x="780" y="405" width="78" height="24" rx="12" fill="#fde9e8"/>
+    <text x="793" y="421" fill="#b83232" font-size="10" font-weight="700">EMERGENCY</text>
+    <rect x="938" y="405" width="70" height="24" rx="12" fill="#fff3d8"/>
+    <text x="953" y="421" fill="#a96b00" font-size="10" font-weight="700">PENDING</text>
+    <path d="M318 445h814" stroke="#edf0f4"/>
+    <rect x="318" y="446" width="814" height="54" fill="#f8f9fa"/>
+    <text x="340" y="478" fill="#1b2a4a" font-weight="600">Water leak under sink</text>
+    <text x="630" y="478" fill="#6c757d">Building 3</text>
+    <rect x="780" y="460" width="67" height="24" rx="12" fill="#fff3d8"/>
+    <text x="797" y="476" fill="#a96b00" font-size="10" font-weight="700">MEDIUM</text>
+    <rect x="938" y="460" width="82" height="24" rx="12" fill="#eaf0fb"/>
+    <text x="952" y="476" fill="#1b2a4a" font-size="10" font-weight="700">APPROVED</text>
+    <path d="M318 500h814" stroke="#edf0f4"/>
+    <rect x="318" y="501" width="814" height="54" fill="#fff"/>
+    <text x="340" y="533" fill="#1b2a4a" font-weight="600">Flickering corridor lights</text>
+    <text x="630" y="533" fill="#6c757d">Building 2</text>
+    <rect x="780" y="515" width="49" height="24" rx="12" fill="#fde9e8"/>
+    <text x="793" y="531" fill="#b83232" font-size="10" font-weight="700">HIGH</text>
+    <rect x="938" y="515" width="78" height="24" rx="12" fill="#edf0f4"/>
+    <text x="952" y="531" fill="#52627a" font-size="10" font-weight="700">ASSIGNED</text>
+  </g>
+  <text x="318" y="594" fill="#8490a2" font-family="Segoe UI,Arial,sans-serif" font-size="11">Illustrative preview · not a runtime screenshot</text>
+</svg>
